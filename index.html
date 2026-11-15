@@ -38,18 +38,24 @@
 
         <div class="hero-visual" aria-hidden="true">
           <figure class="paper">
-            <img src="assets/anagramms-screenshot.png" alt="">
+            <img src="assets/uc331-request-vacation-hero.png" alt="">
           </figure>
-          <pre class="code"><code><span class="c">// the same steps, as text</span>
-<span class="k">subsequence</span>(1, <span class="s">"Read vocabulary"</span>) {
-    <span class="k">simple</span>(1.1, <span class="s">"The system reads the file
-        with the words of the vocabulary"</span>);
-    <span class="k">while</span>(1.2, <span class="s">"For every line of the file..."</span>) {
-        <span class="k">simple</span>(1.2.1, <span class="s">"... splits the line at the
-            word boundaries"</span>);
-        <span class="k">simple</span>(1.2.2, <span class="s">"... appends all words to
-            the vocabulary"</span>);
+          <pre class="code"><code><span class="c">// AI-ready file format</span>
+<span class="k">subsequence</span>(1, <span class="s">"Calculate leave days"</span>) {
+  <span class="k">while</span>(1.1, <span class="s">"For every day of the period..."</span>) {
+    <span class="k">ifElse</span>(1.1.1, <span class="s">"Is the day a work day?"</span>) {
+      <span class="k">if_branch</span>(<span class="s">"no"</span>) {
+        <span class="k">simple</span>(1.1.1.1, <span class="s">"The system does not
+          count the day."</span>);
+      }
+      <span class="k">else_branch</span>(<span class="s">"work day"</span>) {
+        <span class="k">simple</span>(1.1.2.1, <span class="s">"The system counts the
+          day as a leave day."</span>);
+      }
     }
+  }
+  <span class="k">break</span>(1.3, <span class="s">"Exception: Period contains
+    no work day"</span>);
 }</code></pre>
         </div>
       </div>
